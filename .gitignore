@@ -1,0 +1,63 @@
+# --- Unity временные и генерируемые файлы ---
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+[Uu]serSettings/
+
+# --- Настройки Asset Store и плагинов ---
+**/Assets/AssetStoreTools*
+**/assets/assetstoretools*
+/Assets/Plugins/PlasticSCM*
+/assets/plugins/PlasticSCM*
+
+# --- Адресуемые ресурсы (Addressables) ---
+**/Assets/AddressableAssetsData/*/*.bin*
+**/assets/addressableassetsdata/*/*.bin*
+**/Assets/StreamingAssets/aa.meta
+**/assets/streamingassets/*/aa/*
+
+# --- Файлы конфигурации и приватные данные ---
+/ignore.conf
+*.private
+*.private.meta
+^*.private.[0-9]+$
+^*.private.[0-9]+.meta$
+.collabignore
+crashlytics-build.properties
+sysinfo.txt
+
+# --- Проекты и временные файлы IDE (VS, VS Code, JetBrains) ---
+.vs/
+.gradle/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# --- Сборки и пакеты ---
+ExportedObj/
+*.apk
+*.unitypackage
+
+# --- Системные файлы ОС ---
+.DS_Store*
+Thumbs.db
+Desktop.ini
